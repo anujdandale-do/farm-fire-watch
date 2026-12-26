@@ -1,0 +1,29 @@
+# Farm Fire Watch
+
+Shows where and when satellites detected fire hotspots in India,
+using NASA FIRMS data (VIIRS NOAA-20), October to November 2026.
+
+## Features
+- Map of hotspots and daily detection chart
+- Date filter and comparison of two periods
+
+## Databricks
+- Loaded 73,340 rows into a table
+- Checked for missing and duplicate rows with PySpark (none removed)
+- Built a dashboard with Databricks Genie
+
+## Run
+    pip install -r requirements.txt
+    streamlit run app.py
+
+## AI help
+Starter code and guidance came from an AI assistant (Claude).
+
+## Limits
+Hotspots are not all farm fires. Satellites can miss fires.
+
+## Screenshots
+![App](screenshots/app.png)
+![Dashboard](screenshots/dashboard.png)
+![Table](screenshots/table.png)
+![Notebook](screenshots/Nootebook.png)
