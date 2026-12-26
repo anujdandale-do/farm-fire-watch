@@ -1,5 +1,5 @@
 # Farm Fire Watch
-
+**Live demo:** https://farm-fire-watch-anuj.streamlit.app/
 Shows where and when satellites detected fire hotspots in India,
 using NASA FIRMS data (VIIRS NOAA-20), October to November 2026.
 
