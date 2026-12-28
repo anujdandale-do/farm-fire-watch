@@ -34,4 +34,4 @@ Hotspots are not all farm fires. Satellites can miss fires.
 9 of the top 10 areas had a higher daily average in November than in October.
 Some hotspots may come from industry or mining, not farm fires.
 
-![Top 10 areas](screenshots/top10.png)
+![Top 10 areas](screenshots/top10.png.png)
