@@ -19,7 +19,7 @@ using NASA FIRMS data (VIIRS NOAA-20), October to November 2026.
     streamlit run app.py
 
 ## AI help
-Starter code and guidance came from an AI assistant (Claude).
+Most of the app code and step-by-step guidance came from an AI assistant (Claude). I set up the data, Databricks, GitHub and deployment.
 
 ## Limits
 Hotspots are not all farm fires. Satellites can miss fires.
